@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Javier Charotti</title>
-<meta name="description" content="Javier Charotti, economist. Executive Director for Paraguay, Bolivia and Uruguay at the Inter-American Development Bank Group.">
+<title>Carlos Javier Charotti</title>
+<meta name="description" content="Carlos Javier Charotti, economist. Executive Director for Paraguay, Bolivia and Uruguay at the Inter-American Development Bank Group.">
 <style>
   :root { --fg:#1a1a1a; --muted:#5c5c5c; --line:#d9d9d6; --bg:#fdfdfb; --link:#1f3a5f; }
   @media (prefers-color-scheme: dark) { :root { --fg:#e9e7e2; --muted:#a3a19b; --line:#3a3936; --bg:#161615; --link:#a9c1e0; } }
@@ -30,30 +30,39 @@
   p.entry { margin: 0; font-style: italic; } p.entry .when { font-style: normal; }
   ul.b { list-style: disc; padding-left: 1.15rem; margin: .4rem 0 0; color: var(--muted); font-size: .97rem; } ul.b li { margin: 0 0 .3rem; }
   ul.plain li { margin-bottom: .55rem; } .deg { margin: 0; }
+  nav.tabs { display:flex; flex-wrap:wrap; gap:.2rem 1.6rem; margin: 2.4rem 0 1.6rem; border-bottom: 1px solid var(--line); }
+  nav.tabs a { text-decoration:none; color: var(--muted); font-size:.82rem; font-weight:600; letter-spacing:.14em; text-transform:uppercase; padding:.45rem 0; border-bottom:2px solid transparent; margin-bottom:-1px; }
+  nav.tabs a[aria-current] { color: var(--fg); border-bottom-color: var(--fg); }
+  section.tab > h2:first-child { margin-top: 1.6rem; }
+  [hidden] { display:none !important; }
   .paper .t { font-style: italic; }
   .paper .d { display:block; color: var(--muted); font-size: .97rem; margin-top: .15rem; }
   footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; }
-  @media (max-width: 34rem) { main { padding-top: 2.2rem; } .top { flex-direction: column; align-items: flex-start; gap: 1.1rem; } .top img { width: 7rem; height: 7rem; } h1 { font-size: 1.7rem; } .entry { grid-template-columns: 1fr; } }
+  @media (max-width: 34rem) { nav.tabs { gap:.2rem 1rem; } nav.tabs a { letter-spacing:.08em; font-size:.76rem; } main { padding-top: 2.2rem; } .top { flex-direction: column; align-items: flex-start; gap: 1.1rem; } .top img { width: 7rem; height: 7rem; } h1 { font-size: 1.7rem; } .entry { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
 <main>
 
   <header class="top">
-    <img src="charotti.jpg" alt="Javier Charotti" width="720" height="720">
+    <img src="charotti.jpg" alt="Carlos Javier Charotti" width="720" height="720">
     <div>
-      <h1>Javier Charotti</h1>
+      <h1>Carlos Javier Charotti</h1>
       <p class="role">Executive Director for Paraguay, Bolivia and Uruguay<br>Inter-American Development Bank Group</p>
       <p class="links"><a href="Charotti_CV.pdf">CV</a><a href="mailto:carlosjaviercharotti@gmail.com">carlosjaviercharotti@gmail.com</a><a href="https://orcid.org/0000-0001-7509-3430">ORCID</a><a href="https://twitter.com/javiercharotti">@javiercharotti</a></p>
     </div>
   </header>
 
 
-  <h2>About</h2>
+  <nav class="tabs" aria-label="Sections"><a href="#about" aria-current="page">About</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#education">Education</a></nav>
+
+  <section id="about" class="tab">
   <p>I am an economist and an Executive Director of the Inter-American Development Bank Group, in the chair of Paraguay, Bolivia and Uruguay.</p>
   <p>Before joining the Board I was Vice Minister of Economy and Planning of Paraguay, from 2023 to 2025. During those years the Ministry issued the country’s first international bonds in guaraníes, agreed a Resilience and Sustainability Facility with the IMF, and Paraguay reached investment grade. Earlier I worked for more than ten years at the Central Bank of Paraguay, where I was Manager of Economic Studies and Director of the Macroeconomic Models Department.</p>
   <p>I hold a PhD in Economics from the University of Manchester. My research is in macroeconomics, monetary and fiscal policy, sovereign debt and economic history.</p>
+  </section>
 
+  <section id="research" class="tab" hidden>
   <h2>Publications</h2>
   <ul>
     <li class="paper">Charotti, C. J., Palma, N., and Pereira dos Santos, J. (2025). <span class="t">American Treasure and the Decline of Spain.</span> European Economic Review.
@@ -71,6 +80,18 @@
     <li class="paper">Work in progress on sterilized foreign exchange intervention in a small open economy (Paraguay).</li>
   </ul>
 
+  <h2>Conference presentations</h2>
+  <ul class="plain">
+    <li>The Macroeconomics of Public Investment in Infrastructure, Royal Economic Society Annual Conference – Manchester, UK, 2022.</li>
+    <li>The Monetary and Fiscal History of Latin America, Becker Friedman Institute, University of Chicago – USA, December 2018.</li>
+    <li>The Monetary and Fiscal History of Latin America and The Macroeconomics of Itaipu, LACEA-LAMES Annual Meeting – Argentina, 2017.</li>
+    <li>The Monetary and Fiscal History of Paraguay, Central Bank of Paraguay &amp; Becker Friedman Institute – Paraguay, August 2016.</li>
+    <li>The Monetary and Fiscal History of Latin America, Becker Friedman Institute, University of Chicago – USA, January 2016.</li>
+    <li>The Monetary and Fiscal History of Latin America, MOVE, CSIC, Barcelona GSE &amp; UAB – Spain, October 2015.</li>
+  </ul>
+  </section>
+
+  <section id="experience" class="tab" hidden>
   <h2>Professional experience</h2>
   <ul>
     <li class="job"><p class="inst">Inter-American Development Bank (IDB) Group, Washington D.C.</p><p class="entry"><span>Executive Director for Paraguay, Bolivia and Uruguay – Board of Executive Directors</span><span class="when">2025 – present</span></p><p class="entry"><span>Alternate Director – IDB Invest (Inter-American Investment Corporation)</span><span class="when">2025 – present</span></p><ul class="b"><li>Engage directly with finance ministries and central banks of Paraguay, Bolivia, and Uruguay on macroeconomic frameworks, debt sustainability, and investment programming.</li><li>Serve on the principal governance body of the region’s largest development finance institution, with approval authority over loans, guarantees, equity investments, and country strategies across Latin America and the Caribbean.</li><li>Member of the Budget Committee.</li></ul></li>
@@ -86,6 +107,15 @@
     <li class="job"><p class="inst">United Nations Industrial Development Organization, Asunción, Paraguay</p><p class="entry"><span>Researcher</span><span class="when">Jul 2007 – Dec 2007</span></p><ul class="b"><li>Researched the export competitiveness of the oil sector in Paraguay; monitored macroeconomic and industrial activity; prepared economic reports for the Minister of Industry and Commerce.</li></ul></li>
   </ul>
 
+  <h2>Academic experience</h2>
+  <ul>
+    <li class="job"><p class="inst">The University of Manchester, Manchester, United Kingdom</p><p class="entry"><span>Teaching Assistant</span><span class="when">Feb 2021 – Dec 2022</span></p><ul class="b"><li>Macroeconomics I &amp; II (2021–2022). Tutoring, student inquiries, and overseeing graduate teaching assistants and graders.</li></ul></li>
+    <li class="job"><p class="inst">The University of Chicago, Chicago, USA</p><p class="entry"><span>Teaching Assistant</span><span class="when">Jan 2018 – Dec 2018</span></p><ul class="b"><li>Economics for Public Policy, The College (Spring and Autumn 2018); Math Camp, Harris School of Public Policy (September 2018).</li></ul></li>
+    <li class="job"><p class="inst">The University of Chicago, Chicago, USA</p><p class="entry"><span>Research Assistant</span><span class="when">Jun 2018 – Jul 2019</span></p><ul class="b"><li>Analyzed Type I/II errors in public policies and their economic implications.</li></ul></li>
+  </ul>
+  </section>
+
+  <section id="education" class="tab" hidden>
   <h2>Education</h2>
   <ul>
     <li class="job"><p class="inst">The University of Manchester, Manchester, United Kingdom</p><p class="deg">PhD in Economics, March 2023.</p><ul class="b"><li>Dissertation: “Essays in Applied Macroeconomics.”</li><li>PhD CASE Studentship – University of Manchester &amp; Bank of England (ESRC, 2019–2023).</li><li>Advisors: Nuno Palma, Akos Valentinyi, and Ryland Thomas (Bank of England).</li></ul></li>
@@ -93,23 +123,6 @@
     <li class="job"><p class="inst">Torcuato Di Tella University, Buenos Aires, Argentina</p><p class="deg">M.S., Economics, November 2016.</p></li>
     <li class="job"><p class="inst">Torcuato Di Tella University, Buenos Aires, Argentina</p><p class="deg">Postgraduate Diploma, Economics, October 2013.</p></li>
     <li class="job"><p class="inst">National University of Asunción, Paraguay</p><p class="deg">B.A., Economics with a mention in Macroeconomics, September 2007.</p></li>
-  </ul>
-
-  <h2>Academic experience</h2>
-  <ul>
-    <li class="job"><p class="inst">The University of Manchester, Manchester, United Kingdom</p><p class="entry"><span>Teaching Assistant</span><span class="when">Feb 2021 – Dec 2022</span></p><ul class="b"><li>Macroeconomics I &amp; II (2021–2022). Tutoring, student inquiries, and overseeing graduate teaching assistants and graders.</li></ul></li>
-    <li class="job"><p class="inst">The University of Chicago, Chicago, USA</p><p class="entry"><span>Teaching Assistant</span><span class="when">Jan 2018 – Dec 2018</span></p><ul class="b"><li>Economics for Public Policy, The College (Spring and Autumn 2018); Math Camp, Harris School of Public Policy (September 2018).</li></ul></li>
-    <li class="job"><p class="inst">The University of Chicago, Chicago, USA</p><p class="entry"><span>Research Assistant</span><span class="when">Jun 2018 – Jul 2019</span></p><ul class="b"><li>Analyzed Type I/II errors in public policies and their economic implications.</li></ul></li>
-  </ul>
-
-  <h2>Conference presentations</h2>
-  <ul class="plain">
-    <li>The Macroeconomics of Public Investment in Infrastructure, Royal Economic Society Annual Conference – Manchester, UK, 2022.</li>
-    <li>The Monetary and Fiscal History of Latin America, Becker Friedman Institute, University of Chicago – USA, December 2018.</li>
-    <li>The Monetary and Fiscal History of Latin America and The Macroeconomics of Itaipu, LACEA-LAMES Annual Meeting – Argentina, 2017.</li>
-    <li>The Monetary and Fiscal History of Paraguay, Central Bank of Paraguay &amp; Becker Friedman Institute – Paraguay, August 2016.</li>
-    <li>The Monetary and Fiscal History of Latin America, Becker Friedman Institute, University of Chicago – USA, January 2016.</li>
-    <li>The Monetary and Fiscal History of Latin America, MOVE, CSIC, Barcelona GSE &amp; UAB – Spain, October 2015.</li>
   </ul>
 
   <h2>Certificates and training</h2>
@@ -138,14 +151,28 @@
 
   <h2>Other</h2>
   <ul class="plain">
-    <li>Research interests: macroeconomics of small open economies; monetary and fiscal policy; public investment and fiscal multipliers; sovereign debt management and local-currency debt markets; central bank emergency lending and financial crises; monetary and fiscal history of Latin America; economic history.</li>
     <li>Computer skills: MATLAB, Dynare, Python, R, Stata.</li>
     <li>Referee activity: The Manchester School.</li>
     <li>Languages: Spanish (native); English (full professional proficiency).</li>
   </ul>
+  </section>
 
   <footer>The views expressed here are my own and do not represent those of the Inter-American Development Bank, its Board of Executive Directors or the countries I represent.</footer>
 
 </main>
+  <script>
+  (function () {
+    var tabs = document.querySelectorAll('section.tab'), links = document.querySelectorAll('nav.tabs a');
+    function show() {
+      var id = (location.hash || '#about').slice(1), found = false, i;
+      for (i = 0; i < tabs.length; i++) if (tabs[i].id === id) found = true;
+      if (!found) id = 'about';
+      for (i = 0; i < tabs.length; i++) tabs[i].hidden = tabs[i].id !== id;
+      for (i = 0; i < links.length; i++) { if (links[i].getAttribute('href') === '#' + id) links[i].setAttribute('aria-current', 'page'); else links[i].removeAttribute('aria-current'); }
+    }
+    for (var j = 0; j < links.length; j++) links[j].addEventListener('click', function (ev) { ev.preventDefault(); history.replaceState(null, '', this.getAttribute('href')); show(); window.scrollTo(0, 0); });
+    window.addEventListener('hashchange', show); show();
+  })();
+  </script>
 </body>
 </html>
